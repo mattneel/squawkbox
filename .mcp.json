@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "squawkbox": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/mattneel/squawkbox", "squawkbox"]
+    }
+  }
+}

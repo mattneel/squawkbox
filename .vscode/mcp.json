@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "squawkbox": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/mattneel/squawkbox", "squawkbox"]
+    }
+  }
+}
